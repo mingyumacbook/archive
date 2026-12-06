@@ -1,21 +1,27 @@
 {
- "at": "2026-12-06T13:38:33.090Z",
- "stories": 646,
- "translated": 644,
- "summaries": 445,
+ "at": "2026-12-06T21:56:14.654Z",
+ "stories": 606,
+ "translated": 598,
+ "summaries": 418,
  "summaryRun": {
-  "dgOK": 30,
-  "dgNo": 27
+  "dgOK": 5,
+  "dgNo": 17
  },
  "notTranslated": [
   "7 documentaries to watch if you enjoyed You Can See Everything",
-  "‘I want to inspire people’: Meet New York City’s latest Dazed Club Curators"
+  "‘I want to inspire people’: Meet New York City’s latest Dazed Club Curators",
+  "Olivia Rodrigo Revives a Familiar Shimmering Y2K Prada Set",
+  "Rosalía’s Drop-Waist Torishéju Gown Reimagines Suiting",
+  "Hailey Bieber Is Draped in Moss-Green Alaïa for an Outing With Justin",
+  "Amanda Seyfried Dresses to Theme at SNL in a Lace-Trimmed Yellow Carolina Herrera Slip",
+  "Look Like You Have Major Funds With These 31 Chic On-Trend Finds From Shopbop, Nordstrom, and Zara",
+  "From Conner Ives to COS, These Are Winter 2026's Most-Wanted Coats"
  ],
- "trOK": 207,
- "trFail": 2,
+ "trOK": 0,
+ "trFail": 8,
  "pictures": {
-  "checked": 646,
-  "landscape": 645,
-  "portrait": 270
+  "checked": 606,
+  "landscape": 605,
+  "portrait": 257
  }
 }
