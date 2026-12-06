@@ -1,39 +1,21 @@
 {
- "at": "2026-11-24T18:15:23.922Z",
- "stories": 647,
- "translated": 484,
- "summaries": 442,
+ "at": "2026-12-06T13:38:33.090Z",
+ "stories": 646,
+ "translated": 644,
+ "summaries": 445,
  "summaryRun": {
-  "dgOK": 36,
-  "dgNo": 17
+  "dgOK": 30,
+  "dgNo": 27
  },
  "notTranslated": [
-  "The Stars Brought Their Sleek Motorsport Style to the 2026 Formula One Las Vegas Grand Prix",
-  "Louisa Jacobson’s Stylist on 10 Things That Inspire Her Red Carpet Looks",
-  "How the Holy Is Revered and Corrupted in The Body",
-  "2026 베스트 드레서: 한국을 찾은 해외 스타",
-  "The Best Black Friday Sales to Shop Right Now",
-  "지난여름 추억이 담긴 찬란한 하이 주얼리 10",
-  "디올은 왜 의자를 초대장으로 보냈을까, 런웨이에 오른 빈티지 가구",
-  "고성 천진과 청간 해변에서 완성한 샤넬의 해경화",
-  "요즘 멋쟁이들이 코펜하겐으로 향하는 이유",
-  "“안 하면 안 했지, 할 거면 제대로 장원영답게. 그런 생각이에요.”",
-  "매일 입는 블랙 니트가 지겨워질 때, 옷 입는 재미를 살리려면",
-  "2099년 옷차림은 헌터 샤퍼에게 배워 볼게요",
-  "How Rachel Karten Mastered the Intricacies of Social Media",
-  "I Only Buy New Beauty Tools During Black Friday—15 LED Masks, Sauna Mats, and More on Sale Early",
-  "From Olive Young to Amazon: The K-Beauty Black Friday Deals You Should Prioritize",
-  "Not Every Denim Trend Works With the Fur-Trimmed Jacket Trend—This One Does",
-  "First Kendall, Now Hailey—This Is Officially the It-Girl Bag Color of 2027",
-  "케이트 미들턴, 암 투병 과정 담은 다큐멘터리 공개한다",
-  "마일리 사이러스-맥스 모란도, 결혼식의 순간들",
-  "2027년 멋쟁이들은 ‘심심한 스니커즈’를 신습니다"
+  "7 documentaries to watch if you enjoyed You Can See Everything",
+  "‘I want to inspire people’: Meet New York City’s latest Dazed Club Curators"
  ],
- "trOK": 0,
- "trFail": 163,
+ "trOK": 207,
+ "trFail": 2,
  "pictures": {
-  "checked": 647,
-  "landscape": 646,
-  "portrait": 265
+  "checked": 646,
+  "landscape": 645,
+  "portrait": 270
  }
 }
