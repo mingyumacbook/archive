@@ -1,11 +1,11 @@
 {
- "at": "2026-12-07T15:37:26.298Z",
- "stories": 623,
- "translated": 574,
- "summaries": 437,
+ "at": "2026-12-08T05:18:43.225Z",
+ "stories": 635,
+ "translated": 551,
+ "summaries": 451,
  "summaryRun": {
-  "dgOK": 18,
-  "dgNo": 9
+  "dgOK": 27,
+  "dgNo": 13
  },
  "notTranslated": [
   "Olivia Rodrigo Revives a Familiar Shimmering Y2K Prada Set",
@@ -24,16 +24,16 @@
   "‘The Apothecary Diaries’ Film’s Final Trailer Plunges Maomao Into Her Biggest Crisis Yet",
   "딱 15년 전처럼, ‘컬러 야상’이 돌아온다?",
   "고급스러움은 소재가 아니라 손에서 나온다",
-  "올겨울에는 평범한 조합이 더 멋있어 보입니다",
   "겨울의 무자비한 건조함에 대처하는 수분 섭취 방법",
   "건조한 겨울 피부 컨디션 끌어올리는 마스크 레이어링",
+  "올겨울에는 평범한 조합이 더 멋있어 보입니다",
   "요즘 멋지고 예쁜 여자들의 추구미는 이런 느낌"
  ],
  "trOK": 0,
- "trFail": 49,
+ "trFail": 84,
  "pictures": {
-  "checked": 623,
-  "landscape": 621,
-  "portrait": 264
+  "checked": 635,
+  "landscape": 633,
+  "portrait": 282
  }
 }
