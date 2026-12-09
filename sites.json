@@ -1,12 +1,10 @@
 {
- "at": "2026-12-08T18:55:44.066Z",
+ "at": "2026-12-09T05:11:29.741Z",
  "links": 13,
- "checkedNow": 13,
- "ok": 13,
+ "checkedNow": 0,
+ "ok": 0,
  "unreachable": 0,
- "withDescription": 1,
- "withDirector": [
-  "Patrizio Bertelli (wikidata)"
- ],
+ "withDescription": 0,
+ "withDirector": [],
  "defaultUnreachable": []
 }
