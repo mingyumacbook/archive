@@ -1,39 +1,18 @@
 {
- "at": "2026-12-09T05:11:21.980Z",
- "stories": 622,
- "translated": 473,
- "summaries": 453,
+ "at": "2026-12-10T10:31:07.762Z",
+ "stories": 654,
+ "translated": 654,
+ "summaries": 483,
  "summaryRun": {
-  "dgOK": 18,
-  "dgNo": 13
+  "dgOK": 46,
+  "dgNo": 12
  },
- "notTranslated": [
-  "Olivia Rodrigo Revives a Familiar Shimmering Y2K Prada Set",
-  "Rosalía’s Drop-Waist Torishéju Gown Reimagines Suiting",
-  "Hailey Bieber Is Draped in Moss-Green Alaïa for an Outing With Justin",
-  "Amanda Seyfried Dresses to Theme at SNL in a Lace-Trimmed Yellow Carolina Herrera Slip",
-  "From Conner Ives to COS, These Are Winter 2026's Most-Wanted Coats",
-  "Look Like You Have Major Funds With These 31 Chic On-Trend Finds From Shopbop, Nordstrom, and Zara",
-  "세상 제일 힙한 모녀, 29살 카일리와 8살 스토미의 커플 룩",
-  "더블유 코리아 Vol.13 커버의 주인공, 송혜교",
-  "Inside Art Basel Miami: The Celeb Sightings, Buzziest After-Parties, and Most Talked-About Art",
-  "Must Read: Kering Acquires Minority Stake in Willy Chavarria, How Extreme Winter Weather Impacts Garment Workers",
-  "‘They talk about the most ordinary things’: Inside Babestation HQ",
-  "Sweat! Breast milk! Spit! Why perfume embraced the flesh in 2026",
-  "Unpacking 13 gifting archetypes with Courrèges",
-  "Being John Glacier: Inside the mind of London’s prodigious rap-poet",
-  "10 photographers explore the power and pain of womanhood",
-  "Ferreyra Marini: A Luxury Handbag Brand Merging Italian Craft With Architectural Design",
-  "House Of PR Is Seeking SS27 Fashion PR Interns For NYC And LOS ANGELES Offices",
-  "Must Read: Marubeni Buys Majority Stake in Kitsch, Bangladesh Garment Workers Face Dismissals",
-  "Cameron Diaz Freshens Up Her All-Black Look With Celine’s Crystal-Embellished White Pumps",
-  "Zendaya’s Lip Piercing Is the Perfect Combination of Holiday Glitz and Punk Glam"
- ],
- "trOK": 0,
- "trFail": 149,
+ "notTranslated": [],
+ "trOK": 203,
+ "trFail": 0,
  "pictures": {
-  "checked": 622,
-  "landscape": 620,
-  "portrait": 281
+  "checked": 654,
+  "landscape": 652,
+  "portrait": 292
  }
 }
