@@ -1,18 +1,21 @@
 {
- "at": "2026-12-10T10:31:07.762Z",
- "stories": 654,
- "translated": 654,
- "summaries": 483,
+ "at": "2026-12-11T05:57:48.936Z",
+ "stories": 653,
+ "translated": 651,
+ "summaries": 485,
  "summaryRun": {
-  "dgOK": 46,
-  "dgNo": 12
+  "dgOK": 38,
+  "dgNo": 23
  },
- "notTranslated": [],
- "trOK": 203,
- "trFail": 0,
+ "notTranslated": [
+  "K-Way explores London with the communities who know it best",
+  "Inside Paris’s exclusive Lakay screening with Dazed Club and MUBI France"
+ ],
+ "trOK": 51,
+ "trFail": 2,
  "pictures": {
-  "checked": 654,
-  "landscape": 652,
-  "portrait": 292
+  "checked": 653,
+  "landscape": 649,
+  "portrait": 295
  }
 }
