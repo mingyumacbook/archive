@@ -1,39 +1,21 @@
 {
- "at": "2026-12-11T23:45:02.793Z",
- "stories": 641,
- "translated": 598,
- "summaries": 479,
+ "at": "2026-12-12T14:53:18.470Z",
+ "stories": 619,
+ "translated": 617,
+ "summaries": 460,
  "summaryRun": {
-  "dgOK": 30,
-  "dgNo": 26
+  "dgOK": 14,
+  "dgNo": 16
  },
  "notTranslated": [
-  "K-Way explores London with the communities who know it best",
-  "Inside Paris’s exclusive Lakay screening with Dazed Club and MUBI France",
-  "Swarovski’s Kristallwelten is Winter Wonderland for modern art nerds",
-  "Lucy Bronze, Keira Walsh and Alexia Putellas discuss their big rivalry",
-  "Clocking in after hours: Inside New Inc’s holiday party",
-  "Inside Pandora’s star-studded night at The Fashion Awards 2026",
-  "adidas Originals just took over a 200-year-old fort in Jaipur",
-  "Who gets to be a ‘weird girl’?",
-  "Meet the collectives shaping Delhi’s underground music scene",
-  "2026: The year everything became a bet",
-  "Must Read: Aisling Camps Wins 2026 Empowered Vision Award, EU Gives Fur Industry Until 2033 to Voluntarily End Production",
-  "Why Beauty Brands Are Cutting SKUs Instead of Launching More (Best of 2026)",
-  "Akla: An Oral-Care Brand Formulating Elevated Toothpaste in Switzerland",
-  "Weekly Drop Watch: Reformation x Ciara Miller, Damson Madder, Cecilie Bahnsen x Alpha Industries and More",
-  "An Anti-AI Protest Is Quietly Taking Place on Fashion Week Runways (Best of 2026)",
-  "The 41 Best Beauty Gifts to Surprise and Delight",
-  "“Snowberry Pink” Nails Are the Unexpected Way to Embrace Bright Colors This Winter",
-  "Gifts Under $100 That Look More Expensive Than They Are",
-  "Why You Might Want to Think Twice About Under-Eye Filler",
-  "Pippa Middleton Makes a Rare Appearance With Her Husband and Son"
+  "ICYMI: 'Zombie Cells' Are Longevity Skin Care's Latest Frontier, Dr. Deepak Dugar On Cosmetic Treatments & Sam Fine's Approach to Celebrity Makeup",
+  "버버리 떠난 크리스토퍼 베일리, 175년 된 도자기 공방을 사다"
  ],
- "trOK": 0,
- "trFail": 43,
+ "trOK": 60,
+ "trFail": 2,
  "pictures": {
-  "checked": 641,
-  "landscape": 636,
-  "portrait": 285
+  "checked": 619,
+  "landscape": 614,
+  "portrait": 281
  }
 }
