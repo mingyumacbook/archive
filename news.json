@@ -1,21 +1,21 @@
 {
- "at": "2026-12-12T14:53:18.470Z",
- "stories": 619,
- "translated": 617,
- "summaries": 460,
+ "at": "2026-12-13T06:28:44.171Z",
+ "stories": 617,
+ "translated": 615,
+ "summaries": 463,
  "summaryRun": {
   "dgOK": 14,
-  "dgNo": 16
+  "dgNo": 9
  },
  "notTranslated": [
-  "ICYMI: 'Zombie Cells' Are Longevity Skin Care's Latest Frontier, Dr. Deepak Dugar On Cosmetic Treatments & Sam Fine's Approach to Celebrity Makeup",
-  "버버리 떠난 크리스토퍼 베일리, 175년 된 도자기 공방을 사다"
+  "Blake Lively Matches Her Coat to Her Bag for a Suede-on-Suede Look",
+  "The Biebers Match in Sporty Neon Statements for a Los Angeles Coffee Date"
  ],
- "trOK": 60,
+ "trOK": 17,
  "trFail": 2,
  "pictures": {
-  "checked": 619,
-  "landscape": 614,
-  "portrait": 281
+  "checked": 617,
+  "landscape": 612,
+  "portrait": 274
  }
 }
