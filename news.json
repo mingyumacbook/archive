@@ -1,21 +1,39 @@
 {
- "at": "2026-12-13T06:28:44.171Z",
- "stories": 617,
- "translated": 615,
- "summaries": 463,
+ "at": "2026-12-13T23:55:21.407Z",
+ "stories": 623,
+ "translated": 598,
+ "summaries": 468,
  "summaryRun": {
-  "dgOK": 14,
-  "dgNo": 9
+  "dgOK": 16,
+  "dgNo": 10
  },
  "notTranslated": [
+  "The Biebers Match in Sporty Neon Statements for a Los Angeles Coffee Date",
   "Blake Lively Matches Her Coat to Her Bag for a Suede-on-Suede Look",
-  "The Biebers Match in Sporty Neon Statements for a Los Angeles Coffee Date"
+  "Angelina Jolie Hits the Red Carpet in a Decadent Silk Kaftan Embellished With Gold Embroidery",
+  "Kendall Jenner Does Holiday Dressing in a Backless Royal-Blue Tom Ford Dress",
+  "Taylor Swift’s Style Evolution Through the Years",
+  "Zendaya’s London Dune Look Is by One of the City’s Most Experimental Designers",
+  "Warner Bros. Games and NetherRealm Studios Announce 'Injustice 3'",
+  "Bag Charms Are Having a Moment. But What If Yours Had an Attitude?",
+  "SATISFY Unveils Western-Inspired Road Runner, TheROADIE",
+  "Prime Video Unveils Official Trailer for Norse Historical Drama 'Bloodaxe'",
+  "'The Simpsons: Hit & Run' Officially Returns With a Summer 2027 Remake",
+  "Matthew Gray Gubler Plays Albert Einstein's Reckless Great-Grandson in CBS's 'Einstein' Trailer",
+  "Wes Anderson Brings His Whimsical Film World to Life Inside the Kulm Hotel St. Moritz",
+  "Saber Interactive and Lucasfilm Games Unveil 'Star Wars: Knights of the Old Republic Remake'",
+  "12월 셋째 주 별자리 운세",
+  "이젠 너무 지겹잖아요, 올 연말엔 레드 말고 이 컬러요",
+  "에스파부터 아이브까지, 크리스마스를 위한 눈꽃 메이크업",
+  "The 5 Winter 2027 Shoe Trends That Fashion People Are Gravitating Towards at This Very Moment",
+  "Who What Wear Editors Told Me Their 20 Best Fashion Finds This Month",
+  "Fashion People Aren't Wearing Just Any Coat With Jeans—These Are the Trends They're Choosing"
  ],
- "trOK": 17,
- "trFail": 2,
+ "trOK": 0,
+ "trFail": 25,
  "pictures": {
-  "checked": 617,
-  "landscape": 612,
-  "portrait": 274
+  "checked": 623,
+  "landscape": 618,
+  "portrait": 273
  }
 }
