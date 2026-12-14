@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T01:07:13.989Z",
+ "at": "2026-12-14T00:47:37.327Z",
  "log": [
   "probe FW27: nothing yet",
   "probe SS28: nothing yet",
@@ -11,20 +11,20 @@
   "SS26 women colors 10 patterns 3 fabrics 3 themes 0 items 3 details 19 prev SS25",
   "SS26 men colors 10 patterns 3 fabrics 3 themes 0 items 3 details 21 prev SS25",
   "coloro seasons: FW28(Bloodstone, Elemental Verdigris, Healing Turmeric, Smoky Amethyst, Liminal Yellow) SS28(Radiant Earth, Serene Green, Positively Yellow, Flourish Pink, Offline Blue) FW27(Luminous Blue, Russet, Peaceful Lilac, Maize, Deep Green) SS27(Luminous Blue, Energy Orange, Pop Pink, Meadowland Green, Clay)",
-  "i18n/report: 814 texts · 0 newly translated · 0 failed · 813 ko / 1 en kept"
+  "i18n/report: 808 texts · 44 newly translated · 0 failed · 857 ko / 1 en kept"
  ],
  "sample": [
   {
    "name": "Floral",
    "url": "https://tfashion.ai/runway/ss27/floral",
-   "share": 14.2,
-   "prev": 11.4,
-   "change": 2.8,
-   "looks": 1755,
-   "designers": 231,
+   "share": 14.1,
+   "prev": 11.5,
+   "change": 2.6,
+   "looks": 1876,
+   "designers": 253,
    "cat": "patterns",
    "ev": {
-    "pressNote": "Floral came up in 188 articles from WWD, Vogue, Fashionista and 49 more. In the data it was in 14.2% of looks, up from 11.4% in SS26.",
+    "pressNote": "Floral came up in 188 articles from WWD, Vogue, Fashionista and 49 more. In the data it was in 14.1% of looks, up from 11.5% in SS26.",
     "press": [
      {
       "outlet": "WWD",
@@ -113,11 +113,11 @@
       "looks": 33
      }
     ],
-    "moreDesigners": 228,
+    "moreDesigners": 250,
     "cities": [
      {
       "city": "Paris",
-      "share": 11.3,
+      "share": 11.1,
       "looks": null
      },
      {
@@ -127,12 +127,12 @@
      },
      {
       "city": "New York",
-      "share": 16.3,
+      "share": 16.7,
       "looks": null
      },
      {
       "city": "London",
-      "share": 15.1,
+      "share": 15.3,
       "looks": null
      }
     ],
@@ -145,7 +145,7 @@
      {
       "name": "Skirts",
       "kind": "apparel",
-      "share": 25
+      "share": 24
      },
      {
       "name": "White",
@@ -165,10 +165,18 @@
      {
       "name": "Satin",
       "kind": "fabric",
-      "share": 17
+      "share": 16
      }
     ],
     "otherSeasons": [
+     {
+      "season": "Pre-Fall 27",
+      "share": 18.6
+     },
+     {
+      "season": "Resort 27",
+      "share": 14.5
+     },
      {
       "season": "FW26",
       "share": 9.5
@@ -178,20 +186,20 @@
       "share": 12.3
      }
     ],
-    "refreshed": "October 18, 2026"
+    "refreshed": "December 13, 2026"
    }
   },
   {
    "name": "Striped",
    "url": "https://tfashion.ai/runway/ss27/striped",
-   "share": 8.9,
+   "share": 9,
    "prev": 7.4,
-   "change": 1.5,
-   "looks": 1095,
-   "designers": 247,
+   "change": 1.6,
+   "looks": 1193,
+   "designers": 269,
    "cat": "patterns",
    "ev": {
-    "pressNote": "Striped came up in 83 articles from Vogue, WWD, Who What Wear and 31 more. In the data it was in 8.9% of looks, up from 7.4% in SS26.",
+    "pressNote": "Striped came up in 83 articles from Vogue, WWD, Who What Wear and 31 more. In the data it was in 9.0% of looks, up from 7.4% in SS26.",
     "press": [
      {
       "outlet": "Vogue",
@@ -269,22 +277,22 @@
     "designers": [
      {
       "name": "Thom Browne",
-      "looks": 41
+      "looks": 43
      },
      {
       "name": "Dries Van Noten",
       "looks": 22
      },
      {
-      "name": "Junya Watanabe",
-      "looks": 22
+      "name": "Giorgio Armani",
+      "looks": 21
      }
     ],
-    "moreDesigners": 244,
+    "moreDesigners": 266,
     "cities": [
      {
       "city": "Paris",
-      "share": 9.1,
+      "share": 9.4,
       "looks": null
      },
      {
@@ -294,12 +302,12 @@
      },
      {
       "city": "New York",
-      "share": 10.2,
+      "share": 10.1,
       "looks": null
      },
      {
       "city": "London",
-      "share": 8.5,
+      "share": 8.6,
       "looks": null
      }
     ],
@@ -307,22 +315,22 @@
      {
       "name": "Shirts",
       "kind": "apparel",
-      "share": 25
+      "share": 24
      },
      {
       "name": "Pants",
       "kind": "apparel",
-      "share": 20
+      "share": 19
      },
      {
       "name": "White",
       "kind": "color",
-      "share": 37
+      "share": 36
      },
      {
       "name": "Black",
       "kind": "color",
-      "share": 27
+      "share": 26
      },
      {
       "name": "Twill",
@@ -332,10 +340,18 @@
      {
       "name": "Poplin",
       "kind": "fabric",
-      "share": 19
+      "share": 18
      }
     ],
     "otherSeasons": [
+     {
+      "season": "Pre-Fall 27",
+      "share": 9.2
+     },
+     {
+      "season": "Resort 27",
+      "share": 6.1
+     },
      {
       "season": "FW26",
       "share": 7
@@ -345,7 +361,7 @@
       "share": 7.4
      }
     ],
-    "refreshed": "October 18, 2026"
+    "refreshed": "December 13, 2026"
    }
   }
  ]
