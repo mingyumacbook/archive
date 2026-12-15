@@ -1,18 +1,39 @@
 {
- "at": "2026-12-14T14:17:27.559Z",
- "stories": 630,
- "translated": 630,
- "summaries": 470,
+ "at": "2026-12-15T11:39:59.266Z",
+ "stories": 648,
+ "translated": 600,
+ "summaries": 452,
  "summaryRun": {
-  "dgOK": 21,
-  "dgNo": 16
+  "dgOK": 0,
+  "dgNo": 57
  },
- "notTranslated": [],
- "trOK": 55,
- "trFail": 0,
+ "notTranslated": [
+  "Photos from the illegal, adrenaline-fuelled world of Southern street racing",
+  "How Lex Amarni conquered the UK Ug without leaving his house",
+  "The editors of Girl Reader select: What to do, read, watch and shop",
+  "The pop culture moments that defined 2026",
+  "CSM students take us behind the scenes of the Reset Show 2026",
+  "Violetta Group Is Seeking PR Interns In Los Angeles, CA",
+  "Must Read: The Biggest Marketing Trends of 2026, Buyer of Princess Diana's 'Revenge Dress' Shares His Plans",
+  "How Hannah Montana Inspired an Entire Generation of Fashion and Beauty Professionals (Best of 2026)",
+  "Celebrating the Creative Friendship Between Martha Graham and Isamu Noguchi a Century Later",
+  "Period Care Is Getting a K-Beauty Makeover",
+  "In the Age of AI, How Can Anyone Trust That a Novel Is \"Real\"?",
+  "Kylie Jenner Is a Pink Mrs. Claus for Her Kylie Cosmetics Holiday Party",
+  "Inside Princesses Beatrice and Eugenie’s Quiet Sandringham Reunion With Father Andrew",
+  "Bella Hadid’s New “Chocolate Suede Brunette” Hair Is Literally Inspired by Her Roots",
+  "5 Burberry Classics That Belong on Your Holiday Wish List",
+  "Zoë Kravitz and Harry Styles Look So in Sync on Their Opera Date Night",
+  "Tyrese Haliburton Lights Up the Dark With the PUMA Hali 2 \"Night Vision\"",
+  "Don Toliver’s 'Nitrous' Debuts at No. 1 on the Billboard 200 for His Second Chart-Topper of 2026",
+  "Shinya Kozuka Turns TSUCHIYA KABAN Totes Into Hand-Painted Canvases",
+  "Bottega Veneta Reimagines Signature Motifs for FW26 Eyewear"
+ ],
+ "trOK": 0,
+ "trFail": 48,
  "pictures": {
-  "checked": 630,
-  "landscape": 625,
-  "portrait": 285
+  "checked": 648,
+  "landscape": 642,
+  "portrait": 290
  }
 }
