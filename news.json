@@ -1,21 +1,39 @@
 {
- "at": "2026-12-16T06:02:14.127Z",
- "stories": 638,
- "translated": 636,
- "summaries": 468,
+ "at": "2026-12-16T17:24:30.330Z",
+ "stories": 634,
+ "translated": 598,
+ "summaries": 466,
  "summaryRun": {
-  "dgOK": 56,
-  "dgNo": 30
+  "dgOK": 21,
+  "dgNo": 26
  },
  "notTranslated": [
   "The 26 most important outfits of 2026",
-  "Mārama is the first ever Māori gothic horror"
+  "Mārama is the first ever Māori gothic horror",
+  "The Palestinian sisters finding ethical dupes for your fave beauty products",
+  "La Gradiva: A raw coming-of-age film about teenage desire",
+  "Inside Museas, the one-man virtual art museum",
+  "In pictures: The rise of EsDeeKid’s gothic rap empire",
+  "10 years of Kiko Kostadinov: ‘Chasing acknowledgement is very risky’",
+  "How fan fiction took over the world",
+  "Ragebait, AI and North West: How PIXY became the UK’s biggest rapper",
+  "10 photo stories that showcased thriving subcultures in 2026",
+  "Must Read: Valentino Denies Rumors of Alessandro Michele’s Exit, NYC Ban on Surveillance Pricing Takes Effect",
+  "Which Beauty Retailers Are Winning the Indie Perfume Race? (Best of 2026)",
+  "Everyday Chemist: A Canadian Skin-Care Brand Run by a Mother-Daughter Duo",
+  "Shani Darden Wants You to Stop Getting All Your Skin-Care Advice From TikTok",
+  "What Fashion's Creative Director Switch-Ups Mean for Luxury Resale (Best of 2026)",
+  "POV Beauty's CEO on Entering Sephora While Closing Its $15 Million Series A Round",
+  "Zendaya Surprises With a Trio of Understated Looks to Promote Dune: Part Three",
+  "Rihanna Goes Holiday Shopping in a Phoebe Philo Fur Coat and a Pair of Comfy Sweatpants",
+  "The Royals Come Together for King Charles III’s Pre-Christmas Lunch",
+  "La bola negra Is the Type of Movie Miguel Bernardeau Has Been Waiting to Make All His Life"
  ],
- "trOK": 84,
- "trFail": 2,
+ "trOK": 0,
+ "trFail": 36,
  "pictures": {
-  "checked": 638,
-  "landscape": 632,
-  "portrait": 282
+  "checked": 634,
+  "landscape": 628,
+  "portrait": 271
  }
 }
