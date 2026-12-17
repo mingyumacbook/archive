@@ -1,18 +1,37 @@
 {
- "at": "2026-12-17T13:14:39.561Z",
- "stories": 623,
- "translated": 623,
- "summaries": 457,
+ "at": "2026-12-17T19:05:57.369Z",
+ "stories": 618,
+ "translated": 600,
+ "summaries": 449,
  "summaryRun": {
-  "dgOK": 16,
-  "dgNo": 7
+  "dgOK": 10,
+  "dgNo": 15
  },
- "notTranslated": [],
- "trOK": 23,
- "trFail": 0,
+ "notTranslated": [
+  "Electronic duo Overmono on scoring GTA VI and producing Pure Devotion",
+  "London Fashion Week's Fall 2027 Schedule Has Arrived",
+  "Must Read: P&G Beauty Acquires Drmtlgy, Brunello Cucinelli Faces Cyber Attack",
+  "How Do You Build a Career on the Business Side of Fashion?",
+  "A Fashion Brand's Guide to Weathering Demand Spikes (Best of 2026)",
+  "The 26 Most Memorable Fashion Magazine Covers of 2026",
+  "In a Crowded Fragrance Market, House of Memoir Is Betting on Cultural Storytelling",
+  "Kylie Jenner’s Comically-Large Birkin Brings Drama to Her Understated ’90s Uniform",
+  "Margot Robbie’s Black Beret Shakes Up Her All-Brown Fit",
+  "Is the Millennial Pouf Actually Back?",
+  "Who Is the Cast of Dune: Part Three ?",
+  "Michelle and Barack Obama Show Off Their Glamorous Holiday Party Looks",
+  "Taylor Swift Can’t Stop Carrying This Dior Bag",
+  "Angelina Jolie’s Daughter Shiloh Asks for Privacy, Says She’s Not Interested in Fame",
+  "Fragrance Jewelry Is the Easiest Way to Look and Smell Good",
+  "Jennifer Hudson on Beauty Stocking Stuffers and What She Really Thinks of *That* LV Bag From Sex and the City",
+  "Last Chance: These 26 J.Crew Sale Finds Are Perfect For Looking Chic in 2027",
+  "They're Here: The Only 2027 Dress Trends Fashion People Will Wear"
+ ],
+ "trOK": 0,
+ "trFail": 18,
  "pictures": {
-  "checked": 623,
-  "landscape": 617,
-  "portrait": 267
+  "checked": 618,
+  "landscape": 612,
+  "portrait": 264
  }
 }
