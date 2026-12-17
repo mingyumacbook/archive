@@ -1,39 +1,18 @@
 {
- "at": "2026-12-17T00:17:38.437Z",
- "stories": 615,
- "translated": 564,
- "summaries": 451,
+ "at": "2026-12-17T05:58:18.193Z",
+ "stories": 606,
+ "translated": 606,
+ "summaries": 446,
  "summaryRun": {
-  "dgOK": 11,
-  "dgNo": 17
+  "dgOK": 6,
+  "dgNo": 4
  },
- "notTranslated": [
-  "The 26 most important outfits of 2026",
-  "Mārama is the first ever Māori gothic horror",
-  "La Gradiva: A raw coming-of-age film about teenage desire",
-  "Inside Museas, the one-man virtual art museum",
-  "In pictures: The rise of EsDeeKid’s gothic rap empire",
-  "How fan fiction took over the world",
-  "10 photo stories that showcased thriving subcultures in 2026",
-  "Must Read: Valentino Denies Rumors of Alessandro Michele’s Exit, NYC Ban on Surveillance Pricing Takes Effect",
-  "Which Beauty Retailers Are Winning the Indie Perfume Race? (Best of 2026)",
-  "The Palestinian sisters finding ethical dupes for your fave beauty products",
-  "10 years of Kiko Kostadinov: ‘Chasing acknowledgement is very risky’",
-  "Ragebait, AI and North West: How PIXY became the UK’s biggest rapper",
-  "Shani Darden Wants You to Stop Getting All Your Skin-Care Advice From TikTok",
-  "Everyday Chemist: A Canadian Skin-Care Brand Run by a Mother-Daughter Duo",
-  "Zendaya Surprises With a Trio of Understated Looks to Promote Dune: Part Three",
-  "Rihanna Goes Holiday Shopping in a Phoebe Philo Fur Coat and a Pair of Comfy Sweatpants",
-  "The Royals Come Together for King Charles III’s Pre-Christmas Lunch",
-  "La bola negra Is the Type of Movie Miguel Bernardeau Has Been Waiting to Make All His Life",
-  "What Fashion's Creative Director Switch-Ups Mean for Luxury Resale (Best of 2026)",
-  "POV Beauty's CEO on Entering Sephora While Closing Its $15 Million Series A Round"
- ],
- "trOK": 0,
- "trFail": 51,
+ "notTranslated": [],
+ "trOK": 57,
+ "trFail": 0,
  "pictures": {
-  "checked": 615,
-  "landscape": 609,
-  "portrait": 264
+  "checked": 606,
+  "landscape": 600,
+  "portrait": 259
  }
 }
