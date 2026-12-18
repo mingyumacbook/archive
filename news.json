@@ -1,39 +1,18 @@
 {
- "at": "2026-12-18T19:01:16.803Z",
- "stories": 620,
- "translated": 600,
- "summaries": 450,
+ "at": "2026-12-18T23:44:48.720Z",
+ "stories": 614,
+ "translated": 614,
+ "summaries": 446,
  "summaryRun": {
-  "dgOK": 11,
-  "dgNo": 18
+  "dgOK": 12,
+  "dgNo": 11
  },
- "notTranslated": [
-  "A new generation is reclaiming the Bedouin tattoos that inspired Dune",
-  "Yaku Stapleton has your Christmas party hat sorted",
-  "Must Read: Good American Must Pay $9 Million to Fired Employee, Gap Inc. Cuts 124 Jobs",
-  "Here's the Paris Haute Couture Week Spring 2027 Provisional Calendar",
-  "Tekes Fragrances: A New York-Based Fragrance House Tapping Into 'Old World Mastery'",
-  "How I Shop: Ciara Miller (Best of 2026)",
-  "Why Does Beauty Become ‘Niche’ When It’s Black-Founded? (Best of 2026)",
-  "Fashionista Editors' 28 Favorite Beauty Products of 2026",
-  "Weekly Drop Watch: MZ Wallace x Splits59, Converse x Collina Strada, Freja New York and More",
-  "This Year, Minimalism and Maximalism Duked It Out in Fashion",
-  "Charli XCX’s Pre- SNL Fashion Includes a Dramatic Acne Studios Bubble Skirt",
-  "My Time. My Style. My Gondolo.",
-  "Rihanna Spices Up Her Holiday Shopping Trip With Pops of Neon Yellow",
-  "Coach’s Newest Star Geena Meszaros Is Not Lisbeth—But She Loves That Cat Sweater",
-  "Marine Atlan Taps Into the Depths of Teenage Psyche in Her Debut Film, La Gradiva",
-  "Jason Bard Yarmosky’s Birthday Tribute for Katie Holmes Is the Most Romantic Thing You’ll See Today",
-  "Kylie Jenner’s New York Style Streak Is Full of Archival Gems—and Also Some Skims and Khy",
-  "I'm a Celebrity Makeup Artist—This Holiday Season, I'm Trading a Classic Smoky Eye for a Rich Burgundy One",
-  "I Shop For A Living— These Are The Anthropologie, Shopbop, and Ulta Items I’m Eyeing This Week",
-  "This, This, and This Are the First Things I'm Buying in 2027"
- ],
- "trOK": 0,
- "trFail": 20,
+ "notTranslated": [],
+ "trOK": 34,
+ "trFail": 0,
  "pictures": {
-  "checked": 620,
-  "landscape": 615,
-  "portrait": 267
+  "checked": 614,
+  "landscape": 610,
+  "portrait": 258
  }
 }
