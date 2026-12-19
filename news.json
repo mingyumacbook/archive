@@ -1,18 +1,18 @@
 {
- "at": "2026-12-19T05:19:03.435Z",
- "stories": 607,
- "translated": 607,
- "summaries": 439,
+ "at": "2026-12-19T12:19:14.922Z",
+ "stories": 616,
+ "translated": 616,
+ "summaries": 443,
  "summaryRun": {
-  "dgOK": 5,
-  "dgNo": 4
+  "dgOK": 10,
+  "dgNo": 8
  },
  "notTranslated": [],
- "trOK": 7,
+ "trOK": 16,
  "trFail": 0,
  "pictures": {
-  "checked": 607,
-  "landscape": 603,
-  "portrait": 258
+  "checked": 616,
+  "landscape": 612,
+  "portrait": 255
  }
 }
