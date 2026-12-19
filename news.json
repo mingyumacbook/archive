@@ -1,18 +1,26 @@
 {
- "at": "2026-12-19T18:29:03.538Z",
- "stories": 609,
- "translated": 609,
- "summaries": 436,
+ "at": "2026-12-19T23:07:13.994Z",
+ "stories": 607,
+ "translated": 600,
+ "summaries": 432,
  "summaryRun": {
-  "dgOK": 6,
-  "dgNo": 9
+  "dgOK": 2,
+  "dgNo": 8
  },
- "notTranslated": [],
- "trOK": 9,
- "trFail": 0,
+ "notTranslated": [
+  "Céline Dion Honors Her Late Husband With a Sweet Anniversary Tribute",
+  "New Arrivals From HBX: Human Made",
+  "Jacques Marie Mage Turns Stanley Kubrick’s ‘A Clockwork Orange’ Into Eyewear",
+  "The Air Force 1 That Doesn’t Wait for Clear Skies",
+  "Before You Frivolously Spend $200 on Winter Outfits, Check Out This Highly-Edited List From a Senior Shopping Editor",
+  "Winter Is Here—These Are the 4 Staples I’d Keep In My Wardrobe To Look Stylish",
+  "These Are the Pieces Sitting In My Cart For 2027 at Nordstrom, Net-a-Porter, and Zara"
+ ],
+ "trOK": 0,
+ "trFail": 7,
  "pictures": {
-  "checked": 609,
-  "landscape": 605,
-  "portrait": 250
+  "checked": 607,
+  "landscape": 603,
+  "portrait": 241
  }
 }
