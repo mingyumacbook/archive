@@ -1,13 +1,20 @@
 {
- "at": "2026-12-20T05:11:47.564Z",
- "stories": 607,
- "translated": 593,
- "summaries": 428,
+ "at": "2026-12-20T12:30:30.204Z",
+ "stories": 616,
+ "translated": 586,
+ "summaries": 436,
  "summaryRun": {
-  "dgOK": 1,
-  "dgNo": 11
+  "dgOK": 14,
+  "dgNo": 8
  },
  "notTranslated": [
+  "SUBU and MoMA Turn Three Modern Art Icons Into Winter Slippers",
+  "Snoop Dogg, Tori Kelly, Satoshi Fujihara and Ado Unite on the ‘Stranger Than Heaven’ Game Theme Song",
+  "Takahiro Miyashita Prints All Eight Rules of ‘Fight Club’ on a Number (N)ine Tee",
+  "Slam City Skates Gives the adidas Samba a Predator Tongue",
+  "NBA Strips Milwaukee Bucks of Two First-Round Picks Over Gary Trent Jr. Deal",
+  "Official Look at the Nike Air Force 1 ‘07 Low in “Canvas/Woodland Camo”",
+  "Move Over, Beige—These Are the 7 Dynamic New Colour Trends Set to Shake Up 2027",
   "Céline Dion Honors Her Late Husband With a Sweet Anniversary Tribute",
   "New Arrivals From HBX: Human Made",
   "Jacques Marie Mage Turns Stanley Kubrick’s ‘A Clockwork Orange’ Into Eyewear",
@@ -15,19 +22,18 @@
   "Winter Is Here—These Are the 4 Staples I’d Keep In My Wardrobe To Look Stylish",
   "These Are the Pieces Sitting In My Cart For 2027 at Nordstrom, Net-a-Porter, and Zara",
   "Before You Frivolously Spend $200 on Winter Outfits, Check Out This Highly-Edited List From a Senior Shopping Editor",
-  "SUBU and MoMA Turn Three Modern Art Icons Into Winter Slippers",
-  "Snoop Dogg, Tori Kelly, Satoshi Fujihara and Ado Unite on the ‘Stranger Than Heaven’ Game Theme Song",
-  "Takahiro Miyashita Prints All Eight Rules of ‘Fight Club’ on a Number (N)ine Tee",
-  "Slam City Skates Gives the adidas Samba a Predator Tongue",
-  "NBA Strips Milwaukee Bucks of Two First-Round Picks Over Gary Trent Jr. Deal",
-  "Official Look at the Nike Air Force 1 ‘07 Low in “Canvas/Woodland Camo”",
-  "Move Over, Beige—These Are the 7 Dynamic New Colour Trends Set to Shake Up 2027"
+  "검은색 옷만 입는 사람도 탐낼 올겨울 운동화",
+  "몇 년 전 처분한 이 부츠가 다시 갖고 싶어졌습니다",
+  "연말이라 공주님들 모셔 왔어요",
+  "케이트 미들턴의 겨울 패션이 늘 우아했던 이유, 코트에 있었네요",
+  "왜 저래? 끝까지 사과 안 하는 사람의 속마음 4",
+  "등을 구부리고 옷을 바짝 여민 채 세상으로 나아가는 슈링크맥싱"
  ],
  "trOK": 0,
- "trFail": 14,
+ "trFail": 30,
  "pictures": {
-  "checked": 607,
-  "landscape": 603,
-  "portrait": 236
+  "checked": 616,
+  "landscape": 612,
+  "portrait": 237
  }
 }
