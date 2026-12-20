@@ -1,26 +1,33 @@
 {
- "at": "2026-12-19T23:07:13.994Z",
+ "at": "2026-12-20T05:11:47.564Z",
  "stories": 607,
- "translated": 600,
- "summaries": 432,
+ "translated": 593,
+ "summaries": 428,
  "summaryRun": {
-  "dgOK": 2,
-  "dgNo": 8
+  "dgOK": 1,
+  "dgNo": 11
  },
  "notTranslated": [
   "Céline Dion Honors Her Late Husband With a Sweet Anniversary Tribute",
   "New Arrivals From HBX: Human Made",
   "Jacques Marie Mage Turns Stanley Kubrick’s ‘A Clockwork Orange’ Into Eyewear",
   "The Air Force 1 That Doesn’t Wait for Clear Skies",
-  "Before You Frivolously Spend $200 on Winter Outfits, Check Out This Highly-Edited List From a Senior Shopping Editor",
   "Winter Is Here—These Are the 4 Staples I’d Keep In My Wardrobe To Look Stylish",
-  "These Are the Pieces Sitting In My Cart For 2027 at Nordstrom, Net-a-Porter, and Zara"
+  "These Are the Pieces Sitting In My Cart For 2027 at Nordstrom, Net-a-Porter, and Zara",
+  "Before You Frivolously Spend $200 on Winter Outfits, Check Out This Highly-Edited List From a Senior Shopping Editor",
+  "SUBU and MoMA Turn Three Modern Art Icons Into Winter Slippers",
+  "Snoop Dogg, Tori Kelly, Satoshi Fujihara and Ado Unite on the ‘Stranger Than Heaven’ Game Theme Song",
+  "Takahiro Miyashita Prints All Eight Rules of ‘Fight Club’ on a Number (N)ine Tee",
+  "Slam City Skates Gives the adidas Samba a Predator Tongue",
+  "NBA Strips Milwaukee Bucks of Two First-Round Picks Over Gary Trent Jr. Deal",
+  "Official Look at the Nike Air Force 1 ‘07 Low in “Canvas/Woodland Camo”",
+  "Move Over, Beige—These Are the 7 Dynamic New Colour Trends Set to Shake Up 2027"
  ],
  "trOK": 0,
- "trFail": 7,
+ "trFail": 14,
  "pictures": {
   "checked": 607,
   "landscape": 603,
-  "portrait": 241
+  "portrait": 236
  }
 }
