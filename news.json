@@ -1,11 +1,11 @@
 {
- "at": "2026-12-21T15:44:04.186Z",
- "stories": 633,
- "translated": 553,
- "summaries": 448,
+ "at": "2026-12-21T23:17:07.184Z",
+ "stories": 614,
+ "translated": 522,
+ "summaries": 434,
  "summaryRun": {
-  "dgOK": 24,
-  "dgNo": 11
+  "dgOK": 10,
+  "dgNo": 13
  },
  "notTranslated": [
   "Beautiful Winter Fashion Finds From J.Crew, Reformation, and Zara Worth Pausing Your Doomscrolling Over",
@@ -15,25 +15,25 @@
   "우리 모두의 연인, 전도연",
   "작년엔 짧았던 길이가 유행이라면, 올해는 길어졌어요",
   "Kylie Jenner Can't Stop Wearing the Easy Black Trousers That Make Any Leather Jacket Look Chic",
-  "2027년 우리가 알던 청바지가 완전히 달라집니다",
   "무심하게 신을수록 더 매력적인 투박한 ‘이 신발’의 매력",
-  "Move Over, Beige—These Are the 7 Dynamic New Colour Trends Set to Shake Up 2027",
-  "Snoop Dogg, Tori Kelly, Satoshi Fujihara and Ado Unite on the ‘Stranger Than Heaven’ Game Theme Song",
-  "SUBU and MoMA Turn Three Modern Art Icons Into Winter Slippers",
-  "Slam City Skates Gives the adidas Samba a Predator Tongue",
-  "NBA Strips Milwaukee Bucks of Two First-Round Picks Over Gary Trent Jr. Deal",
-  "Official Look at the Nike Air Force 1 ‘07 Low in “Canvas/Woodland Camo”",
-  "Takahiro Miyashita Prints All Eight Rules of ‘Fight Club’ on a Number (N)ine Tee",
-  "검은색 옷만 입는 사람도 탐낼 올겨울 운동화",
-  "몇 년 전 처분한 이 부츠가 다시 갖고 싶어졌습니다",
-  "연말이라 공주님들 모셔 왔어요",
-  "등을 구부리고 옷을 바짝 여민 채 세상으로 나아가는 슈링크맥싱"
+  "2027년 우리가 알던 청바지가 완전히 달라집니다",
+  "‘Effort signalling’: In the age of AI, craft is the new clout",
+  "Naisha’s ambitious debut blends Hindustani melodies with EDM",
+  "6 witches on how to survive the winter solstice",
+  "Behind-the-scenes Polaroids from Blue Velvet’s make-up artist",
+  "These were the wildest fashion moments of 2026",
+  "10 photo stories that took us around the world in 2026",
+  "Inside Fashion’s 'Niche Cool Girl' Obsession (Best of 2026)",
+  "Jacob Elordi Gives a Sweet Nod to Kendall Jenner With His Custom Hockey Jersey",
+  "도시의 시간을 한 손에, 일본 하코다테 굿즈 투어",
+  "‘클리프 부스의 더 뻔뻔한 모험’, 할리우드의 마지막 낭만주의자",
+  "올 한 해 수고한 나에게, 아이허브에서 고른 연말 선물 10"
  ],
- "trOK": 0,
- "trFail": 80,
+ "trOK": 2,
+ "trFail": 92,
  "pictures": {
-  "checked": 633,
-  "landscape": 629,
-  "portrait": 250
+  "checked": 614,
+  "landscape": 610,
+  "portrait": 243
  }
 }
