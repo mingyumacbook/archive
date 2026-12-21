@@ -1,11 +1,11 @@
 {
- "at": "2026-12-20T23:43:04.201Z",
- "stories": 606,
- "translated": 567,
- "summaries": 428,
+ "at": "2026-12-21T05:53:13.452Z",
+ "stories": 608,
+ "translated": 561,
+ "summaries": 430,
  "summaryRun": {
-  "dgOK": 4,
-  "dgNo": 2
+  "dgOK": 6,
+  "dgNo": 4
  },
  "notTranslated": [
   "Move Over, Beige—These Are the 7 Dynamic New Colour Trends Set to Shake Up 2027",
@@ -30,10 +30,10 @@
   "The Smartest Beauty Shoppers Check Walmart First—17 Brands to Buy for Less, From Prada to Dyson"
  ],
  "trOK": 0,
- "trFail": 39,
+ "trFail": 47,
  "pictures": {
-  "checked": 606,
-  "landscape": 602,
-  "portrait": 229
+  "checked": 608,
+  "landscape": 604,
+  "portrait": 233
  }
 }
