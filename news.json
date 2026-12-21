@@ -1,13 +1,22 @@
 {
- "at": "2026-12-21T05:53:13.452Z",
- "stories": 608,
- "translated": 561,
- "summaries": 430,
+ "at": "2026-12-21T15:44:04.186Z",
+ "stories": 633,
+ "translated": 553,
+ "summaries": 448,
  "summaryRun": {
-  "dgOK": 6,
-  "dgNo": 4
+  "dgOK": 24,
+  "dgNo": 11
  },
  "notTranslated": [
+  "Beautiful Winter Fashion Finds From J.Crew, Reformation, and Zara Worth Pausing Your Doomscrolling Over",
+  "겨울을 맞이하는 피부를 위한 선택",
+  "‘보그’와 함께한 알로의 웰니스 데이",
+  "헐리우드 대표 영앤리치, 카일리 제너의 인스타그램 뒤의 일상",
+  "우리 모두의 연인, 전도연",
+  "작년엔 짧았던 길이가 유행이라면, 올해는 길어졌어요",
+  "Kylie Jenner Can't Stop Wearing the Easy Black Trousers That Make Any Leather Jacket Look Chic",
+  "2027년 우리가 알던 청바지가 완전히 달라집니다",
+  "무심하게 신을수록 더 매력적인 투박한 ‘이 신발’의 매력",
   "Move Over, Beige—These Are the 7 Dynamic New Colour Trends Set to Shake Up 2027",
   "Snoop Dogg, Tori Kelly, Satoshi Fujihara and Ado Unite on the ‘Stranger Than Heaven’ Game Theme Song",
   "SUBU and MoMA Turn Three Modern Art Icons Into Winter Slippers",
@@ -18,22 +27,13 @@
   "검은색 옷만 입는 사람도 탐낼 올겨울 운동화",
   "몇 년 전 처분한 이 부츠가 다시 갖고 싶어졌습니다",
   "연말이라 공주님들 모셔 왔어요",
-  "등을 구부리고 옷을 바짝 여민 채 세상으로 나아가는 슈링크맥싱",
-  "케이트 미들턴의 겨울 패션이 늘 우아했던 이유, 코트에 있었네요",
-  "왜 저래? 끝까지 사과 안 하는 사람의 속마음 4",
-  "민들레 홀씨 머리를 피하기 위한 정전기 관리 법",
-  "Built for Layering and Cold-Weather Vistas—Evergreen Is Winter's Chicest Crowd-Pleasing Scent",
-  "It’s Not About the Dress—20 Accessories That'll Make Your NYE Outfit Much More Interesting",
-  "Fashion People in Their 30s and 50s Are Trading Loafers for These Stylish Flats",
-  "If You Hate Winter, These 5 Color Combos Will Make Getting Dressed More Fun",
-  "It's a Jane Austen Winter—25 Romantic Fashion Items I'm Eyeing Right Now",
-  "The Smartest Beauty Shoppers Check Walmart First—17 Brands to Buy for Less, From Prada to Dyson"
+  "등을 구부리고 옷을 바짝 여민 채 세상으로 나아가는 슈링크맥싱"
  ],
  "trOK": 0,
- "trFail": 47,
+ "trFail": 80,
  "pictures": {
-  "checked": 608,
-  "landscape": 604,
-  "portrait": 233
+  "checked": 633,
+  "landscape": 629,
+  "portrait": 250
  }
 }
