@@ -1,39 +1,18 @@
 {
- "at": "2026-12-21T23:17:07.184Z",
- "stories": 614,
- "translated": 522,
- "summaries": 434,
+ "at": "2026-12-22T06:49:09.302Z",
+ "stories": 616,
+ "translated": 616,
+ "summaries": 433,
  "summaryRun": {
-  "dgOK": 10,
-  "dgNo": 13
+  "dgOK": 12,
+  "dgNo": 8
  },
- "notTranslated": [
-  "Beautiful Winter Fashion Finds From J.Crew, Reformation, and Zara Worth Pausing Your Doomscrolling Over",
-  "겨울을 맞이하는 피부를 위한 선택",
-  "‘보그’와 함께한 알로의 웰니스 데이",
-  "헐리우드 대표 영앤리치, 카일리 제너의 인스타그램 뒤의 일상",
-  "우리 모두의 연인, 전도연",
-  "작년엔 짧았던 길이가 유행이라면, 올해는 길어졌어요",
-  "Kylie Jenner Can't Stop Wearing the Easy Black Trousers That Make Any Leather Jacket Look Chic",
-  "무심하게 신을수록 더 매력적인 투박한 ‘이 신발’의 매력",
-  "2027년 우리가 알던 청바지가 완전히 달라집니다",
-  "‘Effort signalling’: In the age of AI, craft is the new clout",
-  "Naisha’s ambitious debut blends Hindustani melodies with EDM",
-  "6 witches on how to survive the winter solstice",
-  "Behind-the-scenes Polaroids from Blue Velvet’s make-up artist",
-  "These were the wildest fashion moments of 2026",
-  "10 photo stories that took us around the world in 2026",
-  "Inside Fashion’s 'Niche Cool Girl' Obsession (Best of 2026)",
-  "Jacob Elordi Gives a Sweet Nod to Kendall Jenner With His Custom Hockey Jersey",
-  "도시의 시간을 한 손에, 일본 하코다테 굿즈 투어",
-  "‘클리프 부스의 더 뻔뻔한 모험’, 할리우드의 마지막 낭만주의자",
-  "올 한 해 수고한 나에게, 아이허브에서 고른 연말 선물 10"
- ],
- "trOK": 2,
- "trFail": 92,
+ "notTranslated": [],
+ "trOK": 108,
+ "trFail": 0,
  "pictures": {
-  "checked": 614,
-  "landscape": 610,
+  "checked": 616,
+  "landscape": 612,
   "portrait": 243
  }
 }
