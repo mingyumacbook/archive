@@ -1,18 +1,39 @@
 {
- "at": "2026-12-22T06:49:09.302Z",
- "stories": 616,
- "translated": 616,
- "summaries": 433,
+ "at": "2026-12-22T16:00:44.532Z",
+ "stories": 631,
+ "translated": 600,
+ "summaries": 434,
  "summaryRun": {
-  "dgOK": 12,
-  "dgNo": 8
+  "dgOK": 16,
+  "dgNo": 19
  },
- "notTranslated": [],
- "trOK": 108,
- "trFail": 0,
+ "notTranslated": [
+  "How clever became the new cool",
+  "10 of our favourite coming-of-age photo stories of 2026",
+  "My Sunday Ski: A London-Based, Fashion-Forward Skiwear Brand",
+  "Did 'The Devil Wears Prada 2' Kill the Fashion Editor Fantasy? (Best of 2026)",
+  "The 27 Best Fashion Purchases Fashionista Editors Made in 2026",
+  "These 8 Pre-Fall 2027 Trends Reveal What Fashion Will Look Like Next Year",
+  "An Esthetician and Longevity Expert on the Treatment That Can 'Really Turn Back the Clock'",
+  "Taylor Swift Cheers on Travis Kelce at His Pre-Christmas Game in a Red Dior Pea Coat",
+  "Your Knee-High Boots Deserve Better Than the Same Outfit on Repeat",
+  "에디터로 변신한 엔하이픈 니키가 그리는 자유",
+  "유쾌한 티셔츠 하나로 크리스마스 분위기 완성한 니콜 키드먼",
+  "스케치 너머, 패션이 형태를 갖추기까지",
+  "연인 켄달 제너 이름 새긴 스키 패션으로 애정 보여준 제이콥 엘로디",
+  "약속 많은 홀리데이 시즌, ‘사회적 에너지’ 지키기",
+  "편지를 써야만 갈 수 있는 스페인 호텔, 엘 엘레바도르",
+  "폭닥하게, 때로는 힙하게! 셀럽들의 모피 아우터 스타일링",
+  "카니예 웨스트, 비앙카 센소리와 결혼 서약 갱신",
+  "활기와 여유를 오가는 사나의 겨울",
+  "기본이지만 잘 입기 힘든 카디건 만점 활용법",
+  "놀 줄 아는 파티 걸은 연말에 꼭 ‘이렇게’ 입더라고요"
+ ],
+ "trOK": 0,
+ "trFail": 31,
  "pictures": {
-  "checked": 616,
-  "landscape": 612,
-  "portrait": 243
+  "checked": 631,
+  "landscape": 625,
+  "portrait": 252
  }
 }
