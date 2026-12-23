@@ -1,39 +1,39 @@
 {
- "at": "2026-12-22T21:38:08.993Z",
- "stories": 619,
- "translated": 569,
- "summaries": 423,
+ "at": "2026-12-23T02:35:21.780Z",
+ "stories": 610,
+ "translated": 550,
+ "summaries": 417,
  "summaryRun": {
-  "dgOK": 14,
-  "dgNo": 20
+  "dgOK": 6,
+  "dgNo": 10
  },
  "notTranslated": [
   "10 of our favourite coming-of-age photo stories of 2026",
-  "Did 'The Devil Wears Prada 2' Kill the Fashion Editor Fantasy? (Best of 2026)",
   "These 8 Pre-Fall 2027 Trends Reveal What Fashion Will Look Like Next Year",
-  "An Esthetician and Longevity Expert on the Treatment That Can 'Really Turn Back the Clock'",
   "Taylor Swift Cheers on Travis Kelce at His Pre-Christmas Game in a Red Dior Pea Coat",
   "에디터로 변신한 엔하이픈 니키가 그리는 자유",
   "Your Knee-High Boots Deserve Better Than the Same Outfit on Repeat",
-  "유쾌한 티셔츠 하나로 크리스마스 분위기 완성한 니콜 키드먼",
+  "An Esthetician and Longevity Expert on the Treatment That Can 'Really Turn Back the Clock'",
   "스케치 너머, 패션이 형태를 갖추기까지",
   "연인 켄달 제너 이름 새긴 스키 패션으로 애정 보여준 제이콥 엘로디",
   "약속 많은 홀리데이 시즌, ‘사회적 에너지’ 지키기",
   "편지를 써야만 갈 수 있는 스페인 호텔, 엘 엘레바도르",
   "폭닥하게, 때로는 힙하게! 셀럽들의 모피 아우터 스타일링",
-  "카니예 웨스트, 비앙카 센소리와 결혼 서약 갱신",
   "놀 줄 아는 파티 걸은 연말에 꼭 ‘이렇게’ 입더라고요",
   "활기와 여유를 오가는 사나의 겨울",
   "돔 페리뇽, 조화를 이루는 시간",
   "Not Stiletto, Not Cone: The Chic Heeled-Boot Trend Fashion People Are Wearing This Winter",
   "뒤집어 입은 것 같은 이 코트, 청바지에 입으면 달라집니다",
-  "창작의 세계를 공유하는 두 세대의 일문이답"
+  "창작의 세계를 공유하는 두 세대의 일문이답",
+  "If You Don't Like Looking Rich and Well-Dressed, Then Ignore These 29 Zara Finds",
+  "Ulta's Holiday Sale Ends in 48 Hours—If I Were You, I'd Buy This, This, and This Before It's Over",
+  "Toteme’s Sale Is So Good, I Genuinely Don’t Know Where to Start"
  ],
  "trOK": 0,
- "trFail": 50,
+ "trFail": 60,
  "pictures": {
-  "checked": 619,
-  "landscape": 613,
-  "portrait": 241
+  "checked": 610,
+  "landscape": 606,
+  "portrait": 236
  }
 }
