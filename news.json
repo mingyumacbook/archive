@@ -1,18 +1,39 @@
 {
- "at": "2026-12-23T11:33:42.480Z",
- "stories": 624,
- "translated": 624,
- "summaries": 425,
+ "at": "2026-12-23T19:06:57.362Z",
+ "stories": 623,
+ "translated": 600,
+ "summaries": 423,
  "summaryRun": {
-  "dgOK": 16,
-  "dgNo": 12
+  "dgOK": 17,
+  "dgNo": 14
  },
- "notTranslated": [],
- "trOK": 84,
- "trFail": 0,
+ "notTranslated": [
+  "Sofia Castellon is the designer behind Charli xcx’s viral SNL look",
+  "Exclusive photos of Charli xcx, Jorja Smith and more at Apple Music Hall",
+  "Pigs in blankets? Matières Fécales’ holiday campaign has some porky guests",
+  "KAWS on skate culture, the escapism of painting and his new Absolut collab",
+  "Coilé Crown: A Textured Hair-Care Brand Making 'Luxurious' Botanical Oil-Based Formulas",
+  "We're Still Not Over These 2026 Press Tour Fashion Moments",
+  "Can Indie Sun-Care Brands Reach ‘Tanmaxxing’ Gen Zs? (Best of 2026)",
+  "Are Fashion Students Designing for the Algorithm? (Best of 2026)",
+  "AI Could Never! —The Stories We Loved the Most in 2026 Were Uniquely Human",
+  "Kate Hudson Has a Rare Three-Generation Outing With Mom Goldie Hawn and Daughter Rani in Aspen",
+  "Rihanna and A$AP Rocky Attend the AWGE Holiday Party in Sleek Black Fits",
+  "Duchess Meghan Can’t Stop Wearing This Toffee-Colored Drape Coat",
+  "Louisa Jacobson, “Triple Gemini” and Star of The Gilded Age , on Her Fashion Evolution",
+  "The AI Pandora’s Box Is Wide Open—It’s Why Artificial Is a Must-Watch",
+  "From Argyle to Aqua Blue, These Are the Winter Sweater Trends That Will Be Everywhere",
+  "Pack It Up, Boxy Blazers—It Girls Are Exclusively Wearing Their Jeans With This Jacket",
+  "If You Hate Cool Outfits, Keep Scrolling—These 3 Jewelry Styling Tricks Level Up a Look in Seconds",
+  "A Closer Look at Tiffany & Co.'s Most Recognizable Gold Bracelets: HardWear and T by Tiffany",
+  "Forget Leather—Jeans Look Classiest With This Sophisticated Jacket Trend",
+  "Kourtney Kardashian's Lemme Supplements Are Really That Good—6 I Swear By, From Sleep to Fiber and Beyond"
+ ],
+ "trOK": 0,
+ "trFail": 23,
  "pictures": {
-  "checked": 624,
-  "landscape": 620,
-  "portrait": 242
+  "checked": 623,
+  "landscape": 619,
+  "portrait": 232
  }
 }
