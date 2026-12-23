@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T01:17:07.027Z",
+ "at": "2026-12-23T16:31:18.515Z",
  "log": [
   "probe FW27: nothing yet",
   "probe SS28: nothing yet",
@@ -11,7 +11,7 @@
   "SS26 women colors 10 patterns 3 fabrics 3 themes 0 items 3 details 19 prev SS25",
   "SS26 men colors 10 patterns 3 fabrics 3 themes 0 items 3 details 21 prev SS25",
   "coloro seasons: FW28(Bloodstone, Elemental Verdigris, Healing Turmeric, Smoky Amethyst, Liminal Yellow) SS28(Radiant Earth, Serene Green, Positively Yellow, Flourish Pink, Offline Blue) FW27(Luminous Blue, Russet, Peaceful Lilac, Maize, Deep Green) SS27(Luminous Blue, Energy Orange, Pop Pink, Meadowland Green, Clay)",
-  "i18n/report: 808 texts · 0 newly translated · 0 failed · 857 ko / 1 en kept"
+  "i18n/report: 820 texts · 43 newly translated · 0 failed · 900 ko / 1 en kept"
  ],
  "sample": [
   {
@@ -20,11 +20,11 @@
    "share": 14.1,
    "prev": 11.5,
    "change": 2.6,
-   "looks": 1876,
-   "designers": 253,
+   "looks": 1877,
+   "designers": 254,
    "cat": "patterns",
    "ev": {
-    "pressNote": "Floral came up in 188 articles from WWD, Vogue, Fashionista and 49 more. In the data it was in 14.1% of looks, up from 11.5% in SS26.",
+    "pressNote": "Floral came up in 192 articles from WWD, Vogue, Marie Claire and 51 more. In the data it was in 14.1% of looks, up from 11.5% in SS26.",
     "press": [
      {
       "outlet": "WWD",
@@ -49,6 +49,12 @@
       "date": "2026-10-01",
       "title": "Chloé Spring 2027: Broderie Anglaise — and Other Obsessions",
       "url": "https://wwd.com/runway/spring-2027/paris/chloe/review/"
+     },
+     {
+      "outlet": "Marie Claire",
+      "date": "2026-12-14",
+      "title": "Spring 2027's Most Anticipated Trends Are Already In Stock at Nordstrom",
+      "url": "https://www.marieclaire.com/fashion/spring-2027-trends-nordstrom-sale/"
      },
      {
       "outlet": "Fashionista",
@@ -91,12 +97,6 @@
       "date": "2026-09-17",
       "title": "The Runways Spoke: Trendy Purple, Red & Teal Make The Best Color Combos",
       "url": "https://www.refinery29.com/en-us/new-york-fashion-week-spring-summer-2027-color-trends"
-     },
-     {
-      "outlet": "W Magazine",
-      "date": "2026-09-16",
-      "title": "11 Things We Saw and Loved at New York Fashion Week Spring 2027",
-      "url": "https://www.wmagazine.com/fashion/new-york-fashion-week-spring-2027-recap"
      }
     ],
     "designers": [
@@ -113,7 +113,7 @@
       "looks": 33
      }
     ],
-    "moreDesigners": 250,
+    "moreDesigners": 251,
     "cities": [
      {
       "city": "Paris",
@@ -171,11 +171,11 @@
     "otherSeasons": [
      {
       "season": "Pre-Fall 27",
-      "share": 18.6
+      "share": 17.2
      },
      {
       "season": "Resort 27",
-      "share": 14.5
+      "share": 14.6
      },
      {
       "season": "FW26",
@@ -186,7 +186,7 @@
       "share": 12.3
      }
     ],
-    "refreshed": "December 13, 2026"
+    "refreshed": "December 23, 2026"
    }
   },
   {
@@ -195,8 +195,8 @@
    "share": 9,
    "prev": 7.4,
    "change": 1.6,
-   "looks": 1193,
-   "designers": 269,
+   "looks": 1194,
+   "designers": 270,
    "cat": "patterns",
    "ev": {
     "pressNote": "Striped came up in 83 articles from Vogue, WWD, Who What Wear and 31 more. In the data it was in 9.0% of looks, up from 7.4% in SS26.",
@@ -284,11 +284,11 @@
       "looks": 22
      },
      {
-      "name": "Giorgio Armani",
+      "name": "Junya Watanabe",
       "looks": 21
      }
     ],
-    "moreDesigners": 266,
+    "moreDesigners": 267,
     "cities": [
      {
       "city": "Paris",
@@ -340,13 +340,13 @@
      {
       "name": "Poplin",
       "kind": "fabric",
-      "share": 18
+      "share": 19
      }
     ],
     "otherSeasons": [
      {
       "season": "Pre-Fall 27",
-      "share": 9.2
+      "share": 9.1
      },
      {
       "season": "Resort 27",
@@ -361,7 +361,7 @@
       "share": 7.4
      }
     ],
-    "refreshed": "December 13, 2026"
+    "refreshed": "December 23, 2026"
    }
   }
  ]
