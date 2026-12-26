@@ -1,18 +1,31 @@
 {
- "at": "2026-12-26T05:59:31.770Z",
- "stories": 605,
- "translated": 605,
- "summaries": 412,
+ "at": "2026-12-26T13:15:51.685Z",
+ "stories": 612,
+ "translated": 600,
+ "summaries": 413,
  "summaryRun": {
-  "dgOK": 2,
-  "dgNo": 3
+  "dgOK": 5,
+  "dgNo": 10
  },
- "notTranslated": [],
- "trOK": 6,
- "trFail": 0,
+ "notTranslated": [
+  "For SS27, iets frans... explores the creative lives of the surf community",
+  "배경도 외모도 넘사벽인, 왕위 계승 서열 2위 조지 왕자",
+  "칙칙한 겨울 룩에 제인 버킨식 한 끗 포인트를 더하는 방법은?",
+  "최민의 가장 투명한 순간들",
+  "I've Tested Over $1000 of Dior Makeup—If I Could Buy Only One Product, It Would Be This",
+  "I'm a Beauty Editor Who Splurges on Fashion—15 Things I Bought This Year With Zero Regrets",
+  "If I See You With One of These 5 Haircuts in 2027, I'll Assume You Have a Celeb Hairstylist on Speed Dial",
+  "Fact: Waiting to Buy These Nordstrom Winter Items Will Only Lead to Regret",
+  "The Unexpected Micro-Trend That Will Revamp Your Shoe Collection",
+  "White Jeans Are Objectively the Chicest Winter Denim Trend—These Are the 2027 Shoe Trends to Pair Them With",
+  "Sarah Pidgeon Just Wore the Spring 2027 Ralph Lauren Top We Haven't Stopped Thinking About",
+  "BTW, Gen Z Are Wearing Skinny Jeans Again—With These Specific Jackets and Shoes"
+ ],
+ "trOK": 0,
+ "trFail": 12,
  "pictures": {
-  "checked": 605,
-  "landscape": 601,
-  "portrait": 234
+  "checked": 612,
+  "landscape": 608,
+  "portrait": 235
  }
 }
