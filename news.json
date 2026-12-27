@@ -1,11 +1,11 @@
 {
- "at": "2026-12-26T23:46:38.337Z",
- "stories": 603,
- "translated": 575,
- "summaries": 406,
+ "at": "2026-12-27T05:56:39.033Z",
+ "stories": 605,
+ "translated": 572,
+ "summaries": 410,
  "summaryRun": {
-  "dgOK": 8,
-  "dgNo": 8
+  "dgOK": 5,
+  "dgNo": 0
  },
  "notTranslated": [
   "For SS27, iets frans... explores the creative lives of the surf community",
@@ -22,18 +22,18 @@
   "Kendall Jenner Wears a Cobalt-Blue Schiaparelli Jacket for Christmas Eve",
   "Duchess Meghan Celebrates the Holidays With an Intimate Look Into Her Family Christmas",
   "Princess Kate Wears a New Coat With a Classic Pillbox Hat for Christmas",
-  "“1-0 Bronny”: LeBron James Gives His Son the Stop in the NBA’s First Father-Son Matchup",
   "Our Pick of the 10 Best Pokémon 30th Anniversary Collaborations of 2026",
   "Basic Beanies Aren't the Only Option—6 Winter Hat Trends Fashion People Are Wearing Instead",
   "Barbour and EDWIN Revisit Three Decades of Vintage Denim",
   "The 2027 Way to Do Cocktail Attire Is Here, and Zero Dresses Are Involved",
-  "ssstein Gives a Vintage Flight Jacket a Hidden Zip for BEAMS’ 50th Anniversary"
+  "New Arrivals From HBX: Human Made",
+  "칙칙한 겨울 룩에 제인 버킨식 한 끗 포인트를 더하는 방법은?"
  ],
  "trOK": 0,
- "trFail": 28,
+ "trFail": 33,
  "pictures": {
-  "checked": 603,
-  "landscape": 600,
-  "portrait": 223
+  "checked": 605,
+  "landscape": 602,
+  "portrait": 226
  }
 }
