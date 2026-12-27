@@ -1,39 +1,21 @@
 {
- "at": "2026-12-27T13:33:29.499Z",
- "stories": 616,
- "translated": 567,
- "summaries": 406,
+ "at": "2026-12-27T18:56:09.073Z",
+ "stories": 604,
+ "translated": 602,
+ "summaries": 414,
  "summaryRun": {
-  "dgOK": 0,
-  "dgNo": 16
+  "dgOK": 17,
+  "dgNo": 3
  },
  "notTranslated": [
-  "같은 검은색 코트를 입어도 유독 멋스러운 이유",
-  "The Unmade Film, 여덟 명의 신인 영화 감독 – 2",
-  "추워도 너무 추울 때, 이 4가지 아이템이 필요합니다",
-  "반클리프 아펠의 날갯짓이 춤이 되고 주얼리에 깃들기까지",
-  "엄마의 ‘최애 자식’, 진짜 있다는 연구 결과",
-  "For SS27, iets frans... explores the creative lives of the surf community",
-  "배경도 외모도 넘사벽인, 왕위 계승 서열 2위 조지 왕자",
-  "If I See You With One of These 5 Haircuts in 2027, I'll Assume You Have a Celeb Hairstylist on Speed Dial",
-  "I'm a Beauty Editor Who Splurges on Fashion—15 Things I Bought This Year With Zero Regrets",
-  "I've Tested Over $1000 of Dior Makeup—If I Could Buy Only One Product, It Would Be This",
-  "White Jeans Are Objectively the Chicest Winter Denim Trend—These Are the 2027 Shoe Trends to Pair Them With",
-  "Fact: Waiting to Buy These Nordstrom Winter Items Will Only Lead to Regret",
-  "BTW, Gen Z Are Wearing Skinny Jeans Again—With These Specific Jackets and Shoes",
-  "Sarah Pidgeon Just Wore the Spring 2027 Ralph Lauren Top We Haven't Stopped Thinking About",
-  "최민의 가장 투명한 순간들",
-  "The Unexpected Micro-Trend That Will Revamp Your Shoe Collection",
-  "Kendall Jenner Wears a Cobalt-Blue Schiaparelli Jacket for Christmas Eve",
-  "Duchess Meghan Celebrates the Holidays With an Intimate Look Into Her Family Christmas",
-  "Princess Kate Wears a New Coat With a Classic Pillbox Hat for Christmas",
-  "Our Pick of the 10 Best Pokémon 30th Anniversary Collaborations of 2026"
+  "Kylie Jenner Receives a Rare Blue Crocodile Hermès Birkin for Christmas",
+  "All the Looks From the 2026 Kardashian-Jenner Christmas Party"
  ],
- "trOK": 0,
- "trFail": 49,
+ "trOK": 51,
+ "trFail": 2,
  "pictures": {
-  "checked": 616,
-  "landscape": 613,
-  "portrait": 223
+  "checked": 604,
+  "landscape": 601,
+  "portrait": 224
  }
 }

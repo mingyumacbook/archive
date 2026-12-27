@@ -1,13 +1,11 @@
 {
- "at": "2026-12-27T13:33:53.663Z",
+ "at": "2026-12-27T18:56:16.135Z",
  "links": 13,
- "checkedNow": 13,
- "ok": 11,
- "unreachable": 2,
- "withDescription": 1,
- "withDirector": [
-  "Patrizio Bertelli (wikidata)"
- ],
+ "checkedNow": 0,
+ "ok": 0,
+ "unreachable": 0,
+ "withDescription": 0,
+ "withDirector": [],
  "defaultUnreachable": [
   "vogue.co.kr (0)",
   "wkorea.com (0)"
