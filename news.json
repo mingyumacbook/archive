@@ -1,13 +1,18 @@
 {
- "at": "2026-12-27T05:56:39.033Z",
- "stories": 605,
- "translated": 572,
- "summaries": 410,
+ "at": "2026-12-27T13:33:29.499Z",
+ "stories": 616,
+ "translated": 567,
+ "summaries": 406,
  "summaryRun": {
-  "dgOK": 5,
-  "dgNo": 0
+  "dgOK": 0,
+  "dgNo": 16
  },
  "notTranslated": [
+  "같은 검은색 코트를 입어도 유독 멋스러운 이유",
+  "The Unmade Film, 여덟 명의 신인 영화 감독 – 2",
+  "추워도 너무 추울 때, 이 4가지 아이템이 필요합니다",
+  "반클리프 아펠의 날갯짓이 춤이 되고 주얼리에 깃들기까지",
+  "엄마의 ‘최애 자식’, 진짜 있다는 연구 결과",
   "For SS27, iets frans... explores the creative lives of the surf community",
   "배경도 외모도 넘사벽인, 왕위 계승 서열 2위 조지 왕자",
   "If I See You With One of These 5 Haircuts in 2027, I'll Assume You Have a Celeb Hairstylist on Speed Dial",
@@ -22,18 +27,13 @@
   "Kendall Jenner Wears a Cobalt-Blue Schiaparelli Jacket for Christmas Eve",
   "Duchess Meghan Celebrates the Holidays With an Intimate Look Into Her Family Christmas",
   "Princess Kate Wears a New Coat With a Classic Pillbox Hat for Christmas",
-  "Our Pick of the 10 Best Pokémon 30th Anniversary Collaborations of 2026",
-  "Basic Beanies Aren't the Only Option—6 Winter Hat Trends Fashion People Are Wearing Instead",
-  "Barbour and EDWIN Revisit Three Decades of Vintage Denim",
-  "The 2027 Way to Do Cocktail Attire Is Here, and Zero Dresses Are Involved",
-  "New Arrivals From HBX: Human Made",
-  "칙칙한 겨울 룩에 제인 버킨식 한 끗 포인트를 더하는 방법은?"
+  "Our Pick of the 10 Best Pokémon 30th Anniversary Collaborations of 2026"
  ],
  "trOK": 0,
- "trFail": 33,
+ "trFail": 49,
  "pictures": {
-  "checked": 605,
-  "landscape": 602,
-  "portrait": 226
+  "checked": 616,
+  "landscape": 613,
+  "portrait": 223
  }
 }
