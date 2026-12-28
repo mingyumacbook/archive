@@ -1,29 +1,18 @@
 {
- "at": "2026-12-27T23:59:49.006Z",
- "stories": 608,
- "translated": 598,
- "summaries": 416,
+ "at": "2026-12-28T06:45:36.957Z",
+ "stories": 619,
+ "translated": 619,
+ "summaries": 422,
  "summaryRun": {
-  "dgOK": 5,
-  "dgNo": 4
+  "dgOK": 14,
+  "dgNo": 8
  },
- "notTranslated": [
-  "Kylie Jenner Receives a Rare Blue Crocodile Hermès Birkin for Christmas",
-  "All the Looks From the 2026 Kardashian-Jenner Christmas Party",
-  "Mariah Carey’s Aspen Style Streak Is All About Statement Shearling",
-  "Dua Lipa Cooks Christmas Dinner in Vintage, Backless Saint Laurent",
-  "12월 다섯째 주 별자리 운세",
-  "뻔한 겨울 외투 말고, 색다른 무언가를 원한다면 바로 ‘이거’요",
-  "새해 첫 달에 찾아오는 낯선 감각",
-  "Cooler Than a V-Neck, Sexier Than a Cardigan—This Buzzy Sweater Trend Will Be Everywhere in 2027",
-  "From Paris to New York: Every Good Capsule Wardrobe Includes This Timeless Skirt Style",
-  "Trust Me, These Zara Items Won't Be in Stock by New Year's Day"
- ],
- "trOK": 0,
- "trFail": 10,
+ "notTranslated": [],
+ "trOK": 29,
+ "trFail": 0,
  "pictures": {
-  "checked": 608,
-  "landscape": 605,
-  "portrait": 225
+  "checked": 619,
+  "landscape": 616,
+  "portrait": 237
  }
 }
