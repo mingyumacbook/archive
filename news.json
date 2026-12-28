@@ -1,18 +1,39 @@
 {
- "at": "2026-12-28T06:45:36.957Z",
- "stories": 619,
- "translated": 619,
- "summaries": 422,
+ "at": "2026-12-28T19:11:51.688Z",
+ "stories": 624,
+ "translated": 600,
+ "summaries": 430,
  "summaryRun": {
-  "dgOK": 14,
-  "dgNo": 8
+  "dgOK": 18,
+  "dgNo": 11
  },
- "notTranslated": [],
- "trOK": 29,
- "trFail": 0,
+ "notTranslated": [
+  "The best nightlife photo stories of 2026",
+  "Meet the hottest new names in British comedy",
+  "Roleplay was the biggest kink of 2026, according to Feeld",
+  "Which Fashion Jobs Pay the Most? (Best of 2026)",
+  "Ariana Grande and Ricky Álvarez Look More in Love Than Ever in New Holiday Photos",
+  "Jordyn Woods Was a Glamorous Snow Queen at the NY Knicks’s Christmas Day Game",
+  "Bella Hadid Spent Her Christmas Volunteering at a Local Charity",
+  "34 New Year’s Nail Ideas to Help You Ring in 2027",
+  "Forget Playing It Safe—the Best Winter Outfits Start With Leopard Print",
+  "Suffering Through the “Retinol Uglies” Is Entirely Optional",
+  "‘어벤져스: 둠스데이’ 다음은 어떤 세계로 이어질까?",
+  "애스펀의 설원보다 화려한, 머라이어 캐리의 모피 코트 스타일링 5",
+  "스크린 떠난 엠마 왓슨이 거둔 결실",
+  "날씬하고 단정하게 퍼 입는 법, 로제처럼요",
+  "이번 주 계속 눈! 한파 패션의 답은 ‘아스펜’에 있습니다",
+  "송혜교가 쏘아올린 올겨울 ‘헤어밴드 코어’",
+  "I Gave My Nervous System a Month Off—the Rituals and Products That Helped Me Wind Down",
+  "I Use These 10 Chic Sleep Upgrades Each Night, and I Swear I Wake Up Feeling (and Looking) Better",
+  "Taylor Swift and Pro Manicurists Agree: \"Gold Locket\" Nails Are Dominating December",
+  "From NYE in Chicago to a Beach in the Caribbean: The One Foolproof Eye Shadow I Packed for All My Holiday Plans"
+ ],
+ "trOK": 0,
+ "trFail": 24,
  "pictures": {
-  "checked": 619,
-  "landscape": 616,
-  "portrait": 237
+  "checked": 624,
+  "landscape": 620,
+  "portrait": 228
  }
 }
