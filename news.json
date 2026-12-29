@@ -1,17 +1,16 @@
 {
- "at": "2026-12-29T03:06:00.824Z",
- "stories": 612,
- "translated": 576,
- "summaries": 423,
+ "at": "2026-12-29T12:47:16.636Z",
+ "stories": 620,
+ "translated": 564,
+ "summaries": 432,
  "summaryRun": {
-  "dgOK": 11,
-  "dgNo": 7
+  "dgOK": 16,
+  "dgNo": 5
  },
  "notTranslated": [
   "The best nightlife photo stories of 2026",
   "Meet the hottest new names in British comedy",
   "Roleplay was the biggest kink of 2026, according to Feeld",
-  "Which Fashion Jobs Pay the Most? (Best of 2026)",
   "Ariana Grande and Ricky Álvarez Look More in Love Than Ever in New Holiday Photos",
   "Jordyn Woods Was a Glamorous Snow Queen at the NY Knicks’s Christmas Day Game",
   "Bella Hadid Spent Her Christmas Volunteering at a Local Charity",
@@ -19,21 +18,22 @@
   "Forget Playing It Safe—the Best Winter Outfits Start With Leopard Print",
   "Suffering Through the “Retinol Uglies” Is Entirely Optional",
   "‘어벤져스: 둠스데이’ 다음은 어떤 세계로 이어질까?",
-  "스크린 떠난 엠마 왓슨이 거둔 결실",
   "애스펀의 설원보다 화려한, 머라이어 캐리의 모피 코트 스타일링 5",
-  "날씬하고 단정하게 퍼 입는 법, 로제처럼요",
+  "스크린 떠난 엠마 왓슨이 거둔 결실",
   "이번 주 계속 눈! 한파 패션의 답은 ‘아스펜’에 있습니다",
   "송혜교가 쏘아올린 올겨울 ‘헤어밴드 코어’",
   "I Gave My Nervous System a Month Off—the Rituals and Products That Helped Me Wind Down",
   "I Use These 10 Chic Sleep Upgrades Each Night, and I Swear I Wake Up Feeling (and Looking) Better",
   "From NYE in Chicago to a Beach in the Caribbean: The One Foolproof Eye Shadow I Packed for All My Holiday Plans",
-  "The Parisian-Backed Flats Fashion People in Their 50s Are Wearing With Gray Trousers"
+  "The Parisian-Backed Flats Fashion People in Their 50s Are Wearing With Gray Trousers",
+  "Are White Jeans In? Yes, But Only If You Style Them Like This",
+  "Mark My Words: Celebs Will Wear These 3 Trends to the Airport in 2027"
  ],
  "trOK": 0,
- "trFail": 36,
+ "trFail": 56,
  "pictures": {
-  "checked": 612,
-  "landscape": 607,
-  "portrait": 229
+  "checked": 620,
+  "landscape": 615,
+  "portrait": 235
  }
 }
