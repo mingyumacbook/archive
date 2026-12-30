@@ -1,39 +1,18 @@
 {
- "at": "2026-12-29T21:24:37.253Z",
- "stories": 612,
- "translated": 544,
- "summaries": 425,
+ "at": "2026-12-30T02:45:07.518Z",
+ "stories": 606,
+ "translated": 606,
+ "summaries": 421,
  "summaryRun": {
-  "dgOK": 8,
-  "dgNo": 8
+  "dgOK": 5,
+  "dgNo": 5
  },
- "notTranslated": [
-  "The art of war: How artists are confronting the military industrial complex",
-  "A list of very serious pop culture predictions for 2027",
-  "‘브리저튼’ 시즌 5, 이번엔 어떤 파격이 기다릴까?",
-  "Did the celebrity beauty brand bubble finally burst in 2026?",
-  "새해 전까지 ‘트윅스마스’를 밀도 있게 보내는 방법",
-  "파리 백화점 BHV 마레, 170년 역사 뒤로하고 쓸쓸한 퇴장",
-  "The best nightlife photo stories of 2026",
-  "Meet the hottest new names in British comedy",
-  "Roleplay was the biggest kink of 2026, according to Feeld",
-  "Ariana Grande and Ricky Álvarez Look More in Love Than Ever in New Holiday Photos",
-  "Jordyn Woods Was a Glamorous Snow Queen at the NY Knicks’s Christmas Day Game",
-  "Bella Hadid Spent Her Christmas Volunteering at a Local Charity",
-  "34 New Year’s Nail Ideas to Help You Ring in 2027",
-  "Forget Playing It Safe—the Best Winter Outfits Start With Leopard Print",
-  "Suffering Through the “Retinol Uglies” Is Entirely Optional",
-  "‘어벤져스: 둠스데이’ 다음은 어떤 세계로 이어질까?",
-  "원 컬러 룩으로 완성한 수지의 ‘어른 여자’룩",
-  "애스펀의 설원보다 화려한, 머라이어 캐리의 모피 코트 스타일링 5",
-  "스크린 떠난 엠마 왓슨이 거둔 결실",
-  "컬러 스타킹으로 다리도 메이크업해 보세요"
- ],
- "trOK": 0,
- "trFail": 68,
+ "notTranslated": [],
+ "trOK": 74,
+ "trFail": 0,
  "pictures": {
-  "checked": 612,
-  "landscape": 607,
-  "portrait": 225
+  "checked": 606,
+  "landscape": 601,
+  "portrait": 229
  }
 }
