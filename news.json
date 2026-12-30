@@ -1,18 +1,33 @@
 {
- "at": "2026-12-30T11:57:33.761Z",
- "stories": 628,
- "translated": 628,
- "summaries": 442,
+ "at": "2026-12-30T19:39:30.289Z",
+ "stories": 614,
+ "translated": 600,
+ "summaries": 430,
  "summaryRun": {
-  "dgOK": 24,
-  "dgNo": 5
+  "dgOK": 7,
+  "dgNo": 11
  },
- "notTranslated": [],
- "trOK": 28,
- "trFail": 0,
+ "notTranslated": [
+  "The New Era of Pop Star Fragrances Is Upon Us (Best of 2026)",
+  "SkinBerry: A Berry-Powered Skin-Care Brand for Tweens and Teens",
+  "The 14 Best Beauty Products Fashionista Editors Tried in December",
+  "Olivia Jade Is Heading Into 2027 With Vintage Bags and a Signature Scent",
+  "In the Age of Algorithms, Teen Magazines Are Making a Comeback (Best of 2026)",
+  "Bella Hadid’s Cozy Ice-Skating Uniform Includes a Fringe-Trimmed Poncho and Brown Leather Skates",
+  "Sweaters and Jeans Are a Classic Pairing—Here’s How to Style Them in 2027",
+  "Lauren Sánchez Bezos Adds a Fluffy, Feathery Statement Coat to Her Collection",
+  "Anne Hathaway Performances in 2026, Ranked",
+  "Kylie Jenner and Timothée Chalamet Spend a Day on the Slopes in Matching Pink Ski Outfits",
+  "Dior’s Festive Metallic Accessories for Holiday and New Year’s Eve",
+  "Trust Me: These 13 Chic Amazon Sale Finds Will Instantly Elevate Everything From Your Home to Your Makeup Bag",
+  "New Year, Same Favorites—5 Fashion Brands I'm Still Shopping in 2027",
+  "Prepare to Screenshot: I Asked Parisian Beauty Insiders To Give Me A Tour of Their Bathroom Shelves"
+ ],
+ "trOK": 0,
+ "trFail": 14,
  "pictures": {
-  "checked": 628,
-  "landscape": 623,
-  "portrait": 246
+  "checked": 614,
+  "landscape": 609,
+  "portrait": 240
  }
 }
