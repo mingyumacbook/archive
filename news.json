@@ -1,21 +1,36 @@
 {
- "at": "2026-12-31T09:31:31.869Z",
- "stories": 624,
- "translated": 622,
- "summaries": 436,
+ "at": "2026-12-31T17:58:36.451Z",
+ "stories": 615,
+ "translated": 598,
+ "summaries": 435,
  "summaryRun": {
-  "dgOK": 18,
-  "dgNo": 12
+  "dgOK": 11,
+  "dgNo": 10
  },
  "notTranslated": [
   "Nights at the museum: When did galleries become the new clubs?",
-  "In pictures: The best dressed club nights of 2026"
+  "In pictures: The best dressed club nights of 2026",
+  "How Hollywood mythologised the tech bro",
+  "The Evening Jacket Is the New Going-Out Top",
+  "Travolta’s Beret, Haaland’s Raccoon and the New York Knicks—These Are the Year’s Best Cultural Moments",
+  "Lauren Sánchez Bezos Trades Her Ski Suits for a Skintight Leather Set in Aspen",
+  "Hailey Bieber Dips Into the Celine Archives for a Fur-Trimmed Brocade Jacket From 2000",
+  "Kylie Jenner Proves an LBD Transcends Seasons",
+  "한 사이즈 크게 입던 코트, 우아해 보이려면 이렇게 입으세요",
+  "몇 년째 헐렁하게 입던 청바지, 2027년엔 이 정도가 예쁩니다",
+  "Fashion People Have Found a Way to Make Leggings Look Expensive—These 6 Trends Are Proof",
+  "Every 2027 Bag Trend to Know—All at Nordstrom",
+  "What's in an It Girl's Bag Right Now, According to 6 Stylish Women in Paris",
+  "I Got a “Nail Facial,” and My Manicure Has Never Looked Better—Now I’m Obsessed With This Polish Duo",
+  "Red Jeans Are Everywhere—These Are the Shoe Trends They Look Chicest With",
+  "Sorry, Leggings: 2027's It Sneakers Look Better With Jeans",
+  "Paris Today, Worldwide Tomorrow: 5 Winter Trends I've Spotted on Elegant French Women"
  ],
- "trOK": 24,
- "trFail": 2,
+ "trOK": 0,
+ "trFail": 17,
  "pictures": {
-  "checked": 624,
-  "landscape": 618,
+  "checked": 615,
+  "landscape": 609,
   "portrait": 232
  }
 }
