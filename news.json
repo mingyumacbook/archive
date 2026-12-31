@@ -1,21 +1,21 @@
 {
- "at": "2026-12-31T01:06:06.988Z",
- "stories": 614,
- "translated": 612,
- "summaries": 427,
+ "at": "2026-12-31T09:31:31.869Z",
+ "stories": 624,
+ "translated": 622,
+ "summaries": 436,
  "summaryRun": {
-  "dgOK": 8,
-  "dgNo": 13
+  "dgOK": 18,
+  "dgNo": 12
  },
  "notTranslated": [
-  "The Best Perfume Trends to Keep on Your Radar in 2027",
-  "Some Meditations On Getting Dressed In 2027"
+  "Nights at the museum: When did galleries become the new clubs?",
+  "In pictures: The best dressed club nights of 2026"
  ],
- "trOK": 26,
+ "trOK": 24,
  "trFail": 2,
  "pictures": {
-  "checked": 614,
-  "landscape": 609,
-  "portrait": 227
+  "checked": 624,
+  "landscape": 618,
+  "portrait": 232
  }
 }
