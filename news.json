@@ -1,33 +1,21 @@
 {
- "at": "2026-12-30T19:39:30.289Z",
+ "at": "2026-12-31T01:06:06.988Z",
  "stories": 614,
- "translated": 600,
- "summaries": 430,
+ "translated": 612,
+ "summaries": 427,
  "summaryRun": {
-  "dgOK": 7,
-  "dgNo": 11
+  "dgOK": 8,
+  "dgNo": 13
  },
  "notTranslated": [
-  "The New Era of Pop Star Fragrances Is Upon Us (Best of 2026)",
-  "SkinBerry: A Berry-Powered Skin-Care Brand for Tweens and Teens",
-  "The 14 Best Beauty Products Fashionista Editors Tried in December",
-  "Olivia Jade Is Heading Into 2027 With Vintage Bags and a Signature Scent",
-  "In the Age of Algorithms, Teen Magazines Are Making a Comeback (Best of 2026)",
-  "Bella Hadid’s Cozy Ice-Skating Uniform Includes a Fringe-Trimmed Poncho and Brown Leather Skates",
-  "Sweaters and Jeans Are a Classic Pairing—Here’s How to Style Them in 2027",
-  "Lauren Sánchez Bezos Adds a Fluffy, Feathery Statement Coat to Her Collection",
-  "Anne Hathaway Performances in 2026, Ranked",
-  "Kylie Jenner and Timothée Chalamet Spend a Day on the Slopes in Matching Pink Ski Outfits",
-  "Dior’s Festive Metallic Accessories for Holiday and New Year’s Eve",
-  "Trust Me: These 13 Chic Amazon Sale Finds Will Instantly Elevate Everything From Your Home to Your Makeup Bag",
-  "New Year, Same Favorites—5 Fashion Brands I'm Still Shopping in 2027",
-  "Prepare to Screenshot: I Asked Parisian Beauty Insiders To Give Me A Tour of Their Bathroom Shelves"
+  "The Best Perfume Trends to Keep on Your Radar in 2027",
+  "Some Meditations On Getting Dressed In 2027"
  ],
- "trOK": 0,
- "trFail": 14,
+ "trOK": 26,
+ "trFail": 2,
  "pictures": {
   "checked": 614,
   "landscape": 609,
-  "portrait": 240
+  "portrait": 227
  }
 }
