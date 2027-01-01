@@ -1,18 +1,39 @@
 {
- "at": "2027-01-01T07:01:52.681Z",
- "stories": 623,
- "translated": 623,
- "summaries": 435,
+ "at": "2027-01-01T16:49:36.079Z",
+ "stories": 627,
+ "translated": 600,
+ "summaries": 438,
  "summaryRun": {
-  "dgOK": 14,
-  "dgNo": 10
+  "dgOK": 18,
+  "dgNo": 18
  },
- "notTranslated": [],
- "trOK": 43,
- "trFail": 0,
+ "notTranslated": [
+  "‘It’s mercilessly grim’: Werwulf is Robert Eggers’ darkest film yet",
+  "2027 will be the year of the furry",
+  "10 musicians to watch in 2027",
+  "11 novels that everyone will be reading in 2027",
+  "Dykes, mosh pits and bushes: The 9 most viewed beauty photo stories of 2026",
+  "The 10 best music photo stories of 2026",
+  "Sandra Bullock Posts Rare Photos of Her Son for His 17th Birthday",
+  "Bella Hadid’s 30th Birthday Outfit Mixed Boho With Western Style",
+  "Hailey Bieber Ends 2026 by Wearing a Bikini in the Snow",
+  "GALLERY DEPT. Goes Solo With the Thomas Sneaker “Black Flames”",
+  "Two Looks in One: The PUMA Speedcat \"Year of the Goat\" Goes Detachable",
+  "The Barbican's 'Characters of Fashion' Exhibition Explores How Literature Shapes Style",
+  "The Air Jordan 6 Returns to Black and Gold for the \"Year of the Goat\"",
+  "Anakin and Young Ahsoka Reunite in the Final ‘Ahsoka’ Season 2 Trailer",
+  "ANCELLM and WISM's Aging Flight Jacket Comes in Faded Black and Beige",
+  "Ja Morant Welcomes the New Year With a Nike Ja 4 \"Triple White\" Release",
+  "A24 Buys the Historic Los Feliz Theatre in Los Angeles",
+  "연말 시상식에서 가장 빛났던 드레스의 주인공은 누구?",
+  "새해엔 가죽 스커트도 이렇게 우아하게 입습니다",
+  "I Escaped the NYC Winter and Spent a Week in Costa Mujeres, Mexico—Here's Everything I Packed"
+ ],
+ "trOK": 0,
+ "trFail": 27,
  "pictures": {
-  "checked": 623,
-  "landscape": 615,
-  "portrait": 243
+  "checked": 627,
+  "landscape": 618,
+  "portrait": 244
  }
 }
