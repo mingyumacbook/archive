@@ -1,39 +1,21 @@
 {
- "at": "2027-01-01T23:49:09.182Z",
- "stories": 604,
- "translated": 573,
- "summaries": 430,
+ "at": "2027-01-02T06:31:57.308Z",
+ "stories": 613,
+ "translated": 611,
+ "summaries": 435,
  "summaryRun": {
-  "dgOK": 3,
-  "dgNo": 10
+  "dgOK": 9,
+  "dgNo": 5
  },
  "notTranslated": [
-  "‘It’s mercilessly grim’: Werwulf is Robert Eggers’ darkest film yet",
-  "2027 will be the year of the furry",
-  "11 novels that everyone will be reading in 2027",
-  "Dykes, mosh pits and bushes: The 9 most viewed beauty photo stories of 2026",
-  "The 10 best music photo stories of 2026",
-  "Sandra Bullock Posts Rare Photos of Her Son for His 17th Birthday",
-  "Hailey Bieber Ends 2026 by Wearing a Bikini in the Snow",
-  "The Barbican's 'Characters of Fashion' Exhibition Explores How Literature Shapes Style",
-  "Anakin and Young Ahsoka Reunite in the Final ‘Ahsoka’ Season 2 Trailer",
-  "ANCELLM and WISM's Aging Flight Jacket Comes in Faded Black and Beige",
-  "새해엔 가죽 스커트도 이렇게 우아하게 입습니다",
-  "A24 Buys the Historic Los Feliz Theatre in Los Angeles",
-  "연말 시상식에서 가장 빛났던 드레스의 주인공은 누구?",
-  "I Escaped the NYC Winter and Spent a Week in Costa Mujeres, Mexico—Here's Everything I Packed",
-  "The 10 Things to Buy This January If You Want Cooler Style in 2027",
-  "Just So You Know, the Most Complimented Items in My Closet Are From Here, Here, and Here",
-  "All the Cool New Yorkers I Know Will Be Wearing These 2027 Sweater Trends—Styled Like This and This",
-  "GALLERY DEPT. Goes Solo With the Thomas Sneaker “Black Flames”",
-  "Two Looks in One: The PUMA Speedcat \"Year of the Goat\" Goes Detachable",
-  "Ja Morant Welcomes the New Year With a Nike Ja 4 \"Triple White\" Release"
+  "2027년, 새해 가장 주목해야 할 가방!",
+  "송혜교의 루틴에서 발견한 ‘화장 잘 먹는 피부’의 조건"
  ],
- "trOK": 0,
- "trFail": 31,
+ "trOK": 42,
+ "trFail": 2,
  "pictures": {
-  "checked": 604,
-  "landscape": 595,
-  "portrait": 238
+  "checked": 613,
+  "landscape": 604,
+  "portrait": 242
  }
 }
