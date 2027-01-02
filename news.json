@@ -1,30 +1,18 @@
 {
- "at": "2027-01-02T15:25:19.545Z",
- "stories": 609,
- "translated": 598,
- "summaries": 429,
+ "at": "2027-01-02T20:47:09.147Z",
+ "stories": 604,
+ "translated": 604,
+ "summaries": 427,
  "summaryRun": {
-  "dgOK": 6,
-  "dgNo": 7
+  "dgOK": 4,
+  "dgNo": 3
  },
- "notTranslated": [
-  "송혜교의 루틴에서 발견한 ‘화장 잘 먹는 피부’의 조건",
-  "2027년, 새해 가장 주목해야 할 가방!",
-  "눈밭에서도 포기할 수 없는 슬림한 데님과 앵클 부츠 조합",
-  "The World's Best Derms Want You to Have A Skincare Routine Dedicated to Your Chest—Start Here",
-  "From Biostimulation to BEMT: 6 Skincare Trends Your Derm Will Be Shocked You Already Know About in 2027",
-  "FYI: This Is the Denim Trend All the It Girls Are Wearing With Fur Coats in Aspen",
-  "If Looking Elegant is the Goal But the Budget is Under $100 Say Hello to These Front Runners From H&M, Nordstrom, and Zara",
-  "How to Look Chic at the Airport in 2027: Buy These 30 Under-$150 It Girl Finds",
-  "3 Elegant Coat Trends Inspired by Jackie Kennedy",
-  "Buy Now, Wear Forever: 30 Classic Coats Whose Cost-Per-Wear Might As Well Be Negative",
-  "I Spend 99% of My Time in Larchmont Village—Locals Are Already Wearing This Outerwear Trend"
- ],
- "trOK": 0,
- "trFail": 11,
+ "notTranslated": [],
+ "trOK": 15,
+ "trFail": 0,
  "pictures": {
-  "checked": 609,
-  "landscape": 600,
-  "portrait": 241
+  "checked": 604,
+  "landscape": 595,
+  "portrait": 238
  }
 }
